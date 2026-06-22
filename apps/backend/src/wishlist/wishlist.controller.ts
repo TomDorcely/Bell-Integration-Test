@@ -10,7 +10,7 @@ import {
   Post,
 } from '@nestjs/common';
 import { WishlistService } from './wishlist.service';
-import { WishlistItem } from './wishlist-item.type';
+import type { WishlistItem } from './wishlist-item.type';
 import { AddToWishlistDto } from './add-to-wishlist.dto';
 
 @Controller('wishlist')
